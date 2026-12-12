@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#161b1d">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'">
+    <meta name="description" content="Mori builds gameplay and backend systems for Roblox. Watch the demos and read the Luau behind them.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mori">
+    <meta property="og:title" content="Mori - Roblox Developer">
+    <meta property="og:description" content="Roblox gameplay systems, with demos and Luau source.">
+    <meta property="og:image" content="assets/og-cover.jpg">
+    <title>Mori - Roblox Developer</title>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="assets/mori-favicon.svg?v=202612122">
+    <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/tokens.css?v=20261212">
+    <link rel="stylesheet" href="styles/main.css?v=20261212">
+    <link rel="stylesheet" href="styles/motion.css?v=20261212">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="page header-inner">
+        <a class="brand" href="#top" aria-label="Mori, home"><span class="brand-mark" aria-hidden="true">&gt;_</span>Mori</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#projects">Work</a>
+          <a href="#studios">Teams</a>
+          <a href="#scope">Process</a>
+        </nav>
+        <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page hero" aria-labelledby="hero-title">
+        <div class="hero-copy" data-motion="hero-copy">
+          <p class="hero-role">Independent Roblox developer</p>
+          <h1 id="hero-title">Roblox systems<br><em>built in Luau.</em></h1>
+          <p class="hero-summary">I'm Mori. I write the code behind combat, inventory, player data and the interfaces players use in-game.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-motion-control>Explore projects <span aria-hidden="true" data-motion-arrow>↓</span></a>
+            <a class="button button-quiet" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="terminal glass">
+          <div class="terminal-bar" aria-hidden="true"><span>&gt;_</span> mori@workstation</div>
+          <div class="terminal-body hero-visual" data-motion="hero-visual">
+            <div class="terminal-output">
+              <pre class="ascii-mark" aria-hidden="true">      .:------:.
+   .-+==------==+-.
+  :+=            =+:
+ -+  ##        ##  +-
+ +:  ###      ###  :+
+.=   ## #    # ##   =.
+.=   ##  #  #  ##   =.
+.=   ##   ##   ##   =.
+ +:  ##        ##  :+
+ -+  ##        ##  +-
+  :+=            =+:
+   .-+==------==+-.
+      .:------:.</pre>
+              <div class="terminal-profile">
+                <p class="terminal-user"><strong>mori@workstation</strong></p>
+                <dl>
+                  <div><dt>Platform</dt><dd>Roblox Studio</dd></div>
+                  <div><dt>Experience</dt><dd>3+ years</dd></div>
+                  <div><dt>Timezone</dt><dd>UTC+3</dd></div>
+                  <div><dt>Status</dt><dd class="terminal-status">Open for commissions</dd></div>
+                </dl>
+              </div>
+              <fieldset class="terminal-palette">
+                <legend class="visually-hidden">Terminal text colour</legend>
+                <label><input id="accent-ice" type="radio" name="accent" aria-label="Ice" checked><span aria-hidden="true"></span></label>
+                <label><input id="accent-rose" type="radio" name="accent" aria-label="Rose"><span aria-hidden="true"></span></label>
+                <label><input id="accent-sage" type="radio" name="accent" aria-label="Sage"><span aria-hidden="true"></span></label>
+                <label><input id="accent-sand" type="radio" name="accent" aria-label="Sand"><span aria-hidden="true"></span></label>
+                <label><input id="accent-blue" type="radio" name="accent" aria-label="Blue"><span aria-hidden="true"></span></label>
+                <label><input id="accent-gray" type="radio" name="accent" aria-label="Gray"><span aria-hidden="true"></span></label>
+              </fieldset>
+            </div>
+            <div class="terminal-footer">
+              <p class="terminal-idle" aria-hidden="true"><span>❯</span><span>~</span><span class="terminal-cursor"></span></p>
+              <label class="cursor-toggle">
+                <input id="pause-cursor" type="checkbox" aria-label="Pause cursor blinking">
+                <span class="cursor-toggle-icon" aria-hidden="true"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page section" id="projects" aria-labelledby="work-title">
+        <div class="section-heading work-heading" data-motion="section">
+          <div>
+            <p class="section-path" aria-hidden="true">~/work</p>
+            <h2 id="work-title">Selected projects</h2>
+          </div>
+          <p>The demos use simple Roblox Studio assets so you can see how each mechanic behaves. The Luau is available alongside them.</p>
+        </div>
+        <noscript><p class="code-launch-status">Enable JavaScript to open source previews.</p></noscript>
+        <div class="project-grid" data-motion-stagger>
+          <article class="project-card project-feature" id="work-combat" aria-labelledby="combat-title" data-motion="section-item">
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-file"><span class="file-mark">◇</span><span>CombatHandler.server.luau</span></div>
+              <pre><code><span class="syntax-keyword">local</span> <span class="syntax-keyword">function</span> <span class="syntax-name">active</span>()
+    <span class="syntax-keyword">return</span> os.clock() &lt; finish and isAlive(character, humanoid, root)
+        and isGrounded(humanoid, root, floor)
+        and (not stillCurrent or stillCurrent())</code></pre>
+            </div>
+            <div class="work-content">
+              <h3 id="combat-title">Combat system</h3>
+              <p>Melee combos, blocks and sprint attacks. Hits, damage and cooldowns are handled on the server.</p>
+              <p class="code-launch-status" data-code-launch-status role="status" hidden></p>
+              <div class="work-actions">
+                <button class="button button-code" type="button" data-project="m1" aria-label="View code: Combat system" disabled>View code <span aria-hidden="true">&lt;/&gt;</span></button>
+                <a class="button button-quiet" href="https://streamable.com/86yjnb" target="_blank" rel="noopener noreferrer" aria-label="Open demo: Combat system (0:59)">Open demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-feature" id="work-tink" aria-labelledby="tink-title" data-motion="section-item">
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-file"><span class="file-mark">◇</span><span>Spark.lua</span></div>
+              <pre><code><span class="syntax-keyword">function</span> <span class="syntax-name">Spark</span>.Start(): any
+    <span class="syntax-keyword">if</span> startPromise ~= <span class="syntax-keyword">nil</span> <span class="syntax-keyword">then</span>
+        <span class="syntax-keyword">return</span> startPromise
+    <span class="syntax-keyword">end</span></code></pre>
+            </div>
+            <div class="work-content">
+              <h3 id="tink-title">Tink game framework</h3>
+              <p>A typed Knit-style framework for services and controllers, with remote signals and staged startup.</p>
+              <p class="code-launch-status" data-code-launch-status role="status" hidden></p>
+              <div class="work-actions">
+                <button class="button button-code" type="button" data-project="tink" aria-label="View code: Tink game framework" disabled>View code <span aria-hidden="true">&lt;/&gt;</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="work-inventory" aria-labelledby="inventory-title" data-motion="section-item">
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-file"><span class="file-mark">◇</span><span>InventoryServer.server.luau</span></div>
+              <pre><code><span class="syntax-keyword">local</span> equipEvent = <span class="syntax-name">newRemote</span>(<span class="syntax-string">"EquipEvent"</span>)
+<span class="syntax-keyword">local</span> dropEvent = <span class="syntax-name">newRemote</span>(<span class="syntax-string">"DropEvent"</span>)
+<span class="syntax-keyword">local</span> syncEvent = <span class="syntax-name">newRemote</span>(<span class="syntax-string">"SyncInventory"</span>)
+<span class="syntax-keyword">local</span> pickupEvent = <span class="syntax-name">newRemote</span>(<span class="syntax-string">"PickupEvent"</span>)</code></pre>
+            </div>
+            <div class="work-content">
+              <h3 id="inventory-title">Inventory and item prompts</h3>
+              <p>Pick up, equip and drop items. The server checks range, ownership and available slots.</p>
+              <p class="code-launch-status" data-code-launch-status role="status" hidden></p>
+              <div class="work-actions">
+                <button class="button button-code" type="button" data-project="inventory" aria-label="View code: Inventory and item prompts" disabled>View code <span aria-hidden="true">&lt;/&gt;</span></button>
+                <a class="button button-quiet" href="https://streamable.com/79m8zy" target="_blank" rel="noopener noreferrer" aria-label="Open demo: Inventory and item prompts (0:46)">Open demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="work-drag" aria-labelledby="drag-title" data-motion="section-item">
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-file"><span class="file-mark">◇</span><span>DragService.server.luau</span></div>
+              <pre><code>    part:<span class="syntax-name">SetNetworkOwner</span>(<span class="syntax-keyword">nil</span>)
+    <span class="syntax-keyword">return</span> <span class="syntax-keyword">true</span>
+<span class="syntax-keyword">end</span></code></pre>
+            </div>
+            <div class="work-content">
+              <h3 id="drag-title">Drag, weight and throw</h3>
+              <p>Drag, carry and throw physical objects with per-item weight and server-controlled ownership.</p>
+              <p class="code-launch-status" data-code-launch-status role="status" hidden></p>
+              <div class="work-actions">
+                <button class="button button-code" type="button" data-project="drag-throw" aria-label="View code: Drag, weight and throw" disabled>View code <span aria-hidden="true">&lt;/&gt;</span></button>
+                <a class="button button-quiet" href="https://streamable.com/hwz5ia" target="_blank" rel="noopener noreferrer" aria-label="Open demo: Drag, weight and throw (1:16)">Open demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="work-ragdoll" aria-labelledby="ragdoll-title" data-motion="section-item">
+            <div class="project-preview" aria-hidden="true">
+              <div class="preview-file"><span class="file-mark">◇</span><span>RagdollController.luau</span></div>
+              <pre><code>    <span class="syntax-name">RagdollController</span>.Cleanup(character)
+    <span class="syntax-keyword">return</span> <span class="syntax-keyword">true</span>
+<span class="syntax-keyword">end</span></code></pre>
+            </div>
+            <div class="work-content">
+              <h3 id="ragdoll-title">R6 and R15 ragdoll</h3>
+              <p>Toggle physics on either rig with camera follow and server-managed recovery.</p>
+              <p class="code-launch-status" data-code-launch-status role="status" hidden></p>
+              <div class="work-actions">
+                <button class="button button-code" type="button" data-project="ragdoll" aria-label="View code: R6 and R15 ragdoll" disabled>View code <span aria-hidden="true">&lt;/&gt;</span></button>
+                <a class="button button-quiet" href="https://streamable.com/nxlskn" target="_blank" rel="noopener noreferrer" aria-label="Open demo: R6 and R15 ragdoll (0:56)">Open demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page section teams" id="about" aria-labelledby="about-title">
+        <div class="section-heading" data-motion="section" id="studios">
+          <p class="section-path" aria-hidden="true">~/teams</p>
+          <h2 id="about-title">Teams I've worked with</h2>
+        </div>
+        <div class="studio-grid" data-motion-stagger>
+          <article class="studio glass" data-motion="section-item" data-count-group>
+            <div class="studio-identity">
+              <img src="assets/phazmas.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <div>
+                <h3><a href="https://www.roblox.com/communities/35271588/PHAZMAS#!/about" target="_blank" rel="noopener noreferrer">PHAZMAS <span aria-hidden="true">↗</span></a></h3>
+                <p>Scripter</p>
+              </div>
+            </div>
+            <dl class="studio-stats">
+              <div><dt>Members</dt><dd data-count>97,953</dd></div>
+              <div><dt>Public visits</dt><dd data-count>4,263,675</dd></div>
+            </dl>
+          </article>
+          <article class="studio glass" data-motion="section-item" data-count-group>
+            <div class="studio-identity">
+              <img src="assets/tidyverse.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <div>
+                <h3><a href="https://www.roblox.com/communities/685069423/Tidyverse#!/about" target="_blank" rel="noopener noreferrer">Tidyverse <span aria-hidden="true">↗</span></a></h3>
+                <p>Scripter</p>
+              </div>
+            </div>
+            <dl class="studio-stats">
+              <div><dt>Members</dt><dd data-count>466,570</dd></div>
+              <div><dt>Public visits</dt><dd data-count>63,791,504</dd></div>
+            </dl>
+          </article>
+        </div>
+        <p class="studio-note">Group totals. Public visits are combined visits across public group experiences.</p>
+      </section>
+
+      <section class="page section process" id="scope" aria-labelledby="scope-title">
+        <div class="section-heading" data-motion="section">
+          <p class="section-path" aria-hidden="true">~/process</p>
+          <h2 id="scope-title">Working with me</h2>
+          <p>Tell me what players should be able to do and when you need it. I'll quote the task once we've talked through the details.</p>
+        </div>
+        <div class="process-list" id="payment" data-motion-stagger>
+          <div data-motion="section-item">
+            <h3>Scope</h3>
+            <p>We agree on what I'm building and what you'll receive. I split larger jobs into milestones. Art and animation are scoped separately.</p>
+          </div>
+          <div data-motion="section-item">
+            <h3>Payment</h3>
+            <p>I usually charge per task after delivery. A 50/50 split also works. I accept Robux, Mastercard transfers, gift cards and crypto. For Robux, we agree on the amount and any platform fee upfront.</p>
+          </div>
+          <div data-motion="section-item">
+            <h3>Handoff</h3>
+            <p>The code is yours to edit and ship after payment. For per-task work you pay for delivered work. On a 50/50 split, the deposit is refundable until I start.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="page contact glass" id="contact" aria-labelledby="contact-title">
+        <div data-motion="section">
+          <p class="section-path" aria-hidden="true">~/contact</p>
+          <h2 id="contact-title">Tell me what you're building.</h2>
+          <p>A short description is enough to get started.</p>
+        </div>
+        <div class="contact-details">
+          <p class="contact-label">Discord</p>
+          <div class="discord-line">
+            <span data-discord-username>lives.matter</span>
+            <button class="button copy-button" type="button" data-copy-discord hidden>Copy username</button>
+          </div>
+          <p class="copy-status" data-copy-status role="status"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page site-footer">
+      <a class="brand" href="#top">Mori <span aria-hidden="true">↑</span></a>
+      <div class="profile-links">
+        <a href="https://github.com/morithedev" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.roblox.com/users/2669200504/profile" target="_blank" rel="noopener noreferrer">Roblox <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+
+    <dialog class="code-dialog" aria-labelledby="code-title" data-code-dialog>
+      <div class="dialog-shell">
+        <header class="dialog-header">
+          <div class="dialog-title-wrap">
+            <p class="eyebrow">Project source</p>
+            <h2 id="code-title" data-code-title>Code preview</h2>
+          </div>
+          <button class="dialog-close" type="button" data-dialog-close aria-label="Close code preview">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </header>
+        <div class="dialog-controls">
+          <label for="code-file-select">Source file</label>
+          <select id="code-file-select" data-file-select></select>
+        </div>
+        <div class="dialog-body">
+          <nav class="file-list" aria-label="Project source files" data-file-list></nav>
+          <div class="code-panel">
+            <p class="code-file-name" data-current-file></p>
+            <div class="dialog-feedback">
+              <p class="dialog-status" data-dialog-status role="status" aria-live="polite">Choose a project to view its source.</p>
+              <button class="dialog-retry" type="button" data-load-retry hidden>Retry loading source</button>
+            </div>
+            <pre class="source-code" tabindex="0" data-source-viewport><code data-source-code></code></pre>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="scripts/main.js?v=20261212"></script>
+  </body>
+</html>

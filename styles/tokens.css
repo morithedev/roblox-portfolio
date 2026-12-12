@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/jetbrains-mono-latin.woff2") format("woff2");
+}
+
+:root {
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --color-bg: #161b1d;
+  --color-surface: #202729;
+  --color-text: #e3e8e7;
+  --color-muted: #b7c1c0;
+  --color-steel: #a4b2b1;
+  --color-action: #9fc9c6;
+  --color-action-hover: #c3dedb;
+  --color-ink: #172121;
+  --color-mint: #aabc9b;
+  --color-line: #3e4a4b;
+  --color-soft: #2b3839;
+  --color-focus: #c3dedb;
+  --color-code-bg: #171d1f;
+  --color-code-text: #dce5e4;
+  --viewer-border: #586969;
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --page-gutter: max(clamp(16px, 5vw, 68px), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --ease-out: cubic-bezier(0.2, 0.75, 0.25, 1);
+  --swatch-ice: #9fc9c6;
+  --swatch-rose: #d999a1;
+  --swatch-sage: #aabc9b;
+  --swatch-sand: #d2b88a;
+  --swatch-blue: #a8b7d2;
+  --swatch-gray: #c2c7ca;
+
+  color-scheme: dark;
+  font-family: var(--font-mono);
+  font-synthesis: none;
+}

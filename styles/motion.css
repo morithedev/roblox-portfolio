@@ -1,0 +1,122 @@
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  [data-motion-state="entering"] {
+    animation: motion-rise 300ms var(--ease-out) var(--motion-delay, 0ms) both;
+  }
+
+  [data-motion="hero-copy"][data-motion-state="entering"] {
+    animation-duration: 320ms;
+  }
+
+  [data-motion="hero-visual"][data-motion-state="entering"] {
+    animation-duration: 360ms;
+    animation-delay: 45ms;
+  }
+
+  .terminal-body[data-motion-state="entering"] .ascii-mark,
+  .terminal-body[data-motion-state="entering"] .terminal-profile dl > div,
+  .terminal-body[data-motion-state="entering"] .terminal-palette {
+    animation: terminal-line 240ms var(--ease-out) both;
+  }
+
+  .terminal-body[data-motion-state="entering"] .ascii-mark {
+    animation-delay: 75ms;
+  }
+
+  .terminal-body[data-motion-state="entering"] .terminal-profile dl > div:nth-child(2) {
+    animation-delay: 35ms;
+  }
+
+  .terminal-body[data-motion-state="entering"] .terminal-profile dl > div:nth-child(3) {
+    animation-delay: 70ms;
+  }
+
+  .terminal-body[data-motion-state="entering"] .terminal-profile dl > div:nth-child(4),
+  .terminal-body[data-motion-state="entering"] .terminal-palette {
+    animation-delay: 120ms;
+  }
+
+  body:not(.dialog-open) .terminal:has(#pause-cursor:not(:checked)) .terminal-idle[data-cursor-visible] .terminal-cursor {
+    animation: terminal-cursor 1100ms steps(1, end) infinite;
+  }
+
+  .terminal-user, .terminal-status, .ascii-mark {
+    transition: color 140ms ease;
+  }
+
+  @keyframes motion-rise {
+    from {
+      opacity: .7;
+      transform: translateY(9px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes terminal-line {
+    from {
+      opacity: .34;
+      transform: translateY(3px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes terminal-cursor {
+    0%, 100% { opacity: 1; }
+    55% { opacity: 0; }
+  }
+
+  .button:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .button, .header-contact {
+      transition:
+        transform 140ms var(--ease-out),
+        background-color 160ms ease,
+        border-color 160ms ease,
+        color 160ms ease;
+    }
+
+    .site-nav a, .profile-links a {
+      transition: color 140ms ease;
+    }
+
+    .project-card {
+      transition: border-color 160ms ease;
+    }
+
+    .project-card:hover, .project-card:focus-within {
+      border-color: var(--viewer-border);
+    }
+
+    .button span, .header-contact span {
+      transition: transform 160ms var(--ease-out);
+    }
+
+    .button:hover span, .button:focus-visible span, .header-contact:hover span {
+      transform: translateX(2px);
+    }
+
+    .hero-actions .button-primary:hover span {
+      transform: translateY(2px);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-toggle {
+    display: none;
+  }
+}
